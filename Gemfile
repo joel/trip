@@ -104,7 +104,7 @@ group :development, :test do
   gem "brakeman", require: false
 
   # Static analysis for pack boundaries [https://github.com/Shopify/packwerk]
-  gem "packwerk", "~> 3.3", require: false
+  gem "packwerk", "~> 3.4", require: false
 
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
