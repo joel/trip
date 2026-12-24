@@ -58,7 +58,7 @@ gem "reverse_markdown"
 gem "rubyzip", require: "zip"
 
 # View components
-gem "phlex-rails", "~> 2.0"
+gem "phlex-rails", "~> 3.0"
 
 # Modularity — domain packs with enforced boundaries (Packwerk).
 # packs-rails registers each pack's autoload/eager-load paths at boot, so it
