@@ -378,7 +378,7 @@ GEM
     paper_trail (17.0.0)
       activerecord (>= 7.1)
       request_store (~> 1.4)
-    parallel (2.3.0)
+    parallel (2.3.1)
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
@@ -469,7 +469,7 @@ GEM
     refract (1.1.0)
       prism
       zeitwerk
-    regexp_parser (2.13.4)
+    regexp_parser (2.14.1)
     reline (0.8.0)
       io-console (~> 0.9)
     request_store (1.7.0)
@@ -551,7 +551,7 @@ GEM
     rubocop-rspec (3.11.0)
       lint_roller (~> 1.1)
       rubocop (~> 1.92)
-    rubocop-rspec_rails (2.33.0)
+    rubocop-rspec_rails (2.34.0)
       lint_roller (~> 1.1)
       rubocop (~> 1.89)
       rubocop-rspec (~> 3.5)
