@@ -47,7 +47,7 @@ gem "dry-monads", "~> 1.11"
 
 # Persistence safety — soft-delete (discard) + record versioning (paper_trail)
 gem "discard", "~> 2.0"
-gem "paper_trail", "~> 17.0"
+gem "paper_trail", "~> 17.1"
 
 # MCP (Model Context Protocol) server
 gem "mcp", "~> 0.24"
