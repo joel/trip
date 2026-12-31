@@ -50,7 +50,7 @@ gem "discard", "~> 2.0"
 gem "paper_trail", "~> 17.1"
 
 # MCP (Model Context Protocol) server
-gem "mcp", "~> 0.24"
+gem "mcp", "~> 1.15"
 
 # Export
 gem "gepub", "~> 2.0"
